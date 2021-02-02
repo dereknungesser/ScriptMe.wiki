@@ -1,1 +1,1 @@
-![image](file:///Users/derek/Desktop/Screen%20Shot%202021-02-02%20at%2011.23.47%20AM.png)
+![image](https://user-images.githubusercontent.com/67299290/106630800-2654a980-654a-11eb-8311-b6330d62ee1c.png)
