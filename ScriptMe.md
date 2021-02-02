@@ -13,7 +13,7 @@ ScriptMe is a web-based text editor that is geared towards writing screenplays. 
 ---
 ### Wireframe Layout
 
-## 1. Text-editor (landing page after login)
+## 1. Text-editor (home page after login)
 ![](https://user-images.githubusercontent.com/67299290/106634815-2787d580-654e-11eb-9658-24c44063f61a.png)
 
 ## 2. Character Generator
