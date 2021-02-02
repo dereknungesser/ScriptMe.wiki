@@ -113,10 +113,10 @@ Save a single character of the specified id
 
 ### Get Characters
 
-Retrieves a single document of the specified id
+Retrieves all characters
 
-#### `GET /api/characters/:id/`
-#### `fetch(/api/characters/:id/)`
+#### `GET /api/characters`
+#### `fetch(/api/characters)`
 
 #### Path Parameters
 
