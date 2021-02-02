@@ -70,7 +70,7 @@ Create a project of the specified id
 Retrieves all documents of the specified project id
 
 #### `GET /api/projects/:id`
-#### `fetch(/api/projects/:id/)`
+#### `fetch(/api/documents)`
 
 #### Path Parameters
 
