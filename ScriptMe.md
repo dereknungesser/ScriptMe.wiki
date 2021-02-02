@@ -1,4 +1,4 @@
-Welcome to the ScriptMe Wiki page!
+**Welcome to the ScriptMe Wiki page!**
 
 This project was created by Derek Nungesser.
 
