@@ -18,7 +18,7 @@ Save a single document of the specified id
 
 ---
 
-### Get a document
+### Get a Document
 
 Retrieves a single document of the specified id
 
@@ -37,7 +37,7 @@ Returns an object containing the document's information
 
 ---
 
-### Delete a document
+### Delete a Document
 
 Deletes a single document of the specified id
 
@@ -70,6 +70,7 @@ Create a project of the specified id
 Retrieves all documents of the specified project id
 
 #### `GET /api/projects/:id`
+#### `fetch(/api/projects/:id/)`
 
 #### Path Parameters
 
@@ -129,7 +130,7 @@ Returns an array containing the objects of the characters' information
 
 ---
 
-### Delete a character
+### Delete a Character
 
 Deletes a single character of the specified id
 
