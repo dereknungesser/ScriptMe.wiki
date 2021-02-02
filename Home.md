@@ -46,10 +46,6 @@ Routes that return an HTML page that the user can interact with
 
 [MVP Feature List]: ./MVP-Features-List
 
-[User Stories and Acceptance Criteria]: ./user-stories
-
 [Database Schema]: ./database-schema
-
-[Frontend Routes]: ./frontend-routes
 
 [API Documentation]: ./api-documentation
