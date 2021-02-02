@@ -1,1 +1,1 @@
-![](https://dbdiagram.io/d/60186ec480d742080a38b761)
+`https://dbdiagram.io/d/60186ec480d742080a38b761`
