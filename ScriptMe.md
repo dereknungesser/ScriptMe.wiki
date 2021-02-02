@@ -4,6 +4,12 @@ This project was created by Derek Nungesser.
 
 ScriptMe is a web-based text editor that is geared towards writing screenplays. ScriptMe is a fun and simple way to write scripts and get some ideas if you get stuck.
 
+**ScriptMe Technologies Used**
+
+* NodeJS
+* React/Redux
+* SlateJS
+
 ---
 ### Wireframe Layout
 
