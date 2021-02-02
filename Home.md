@@ -1,42 +1,32 @@
-** ScriptMe MVP Feature List **
+Welcome to the ScriptMe Wiki page!
 
-## 1. Hosting on Heroku
+This project was created by Derek Nungesser.
 
-- Hosted on a live link that never sleeps
+ScriptMe is a web-based text editor that is geared towards writing screenplays. ScriptMe is a fun and simple way to write scripts and get some ideas if you get stuck.
 
-## 2. New account creation, login, and guest/demo login
+## [MVP Feature List]
 
-- Users can sign up, sign in, log out
-- Users can use a demo login to try the site
-- Users can't use main features without logging in
+List of features needed for the minimum viable product, MVP
 
-## 3. Text-Editor
+## [Database Schema]
 
-- Logged-in users can write on a text editor that is formatted like a screenplay.
-- Logged-in users can save their work to a project folder created by them.
-- Logged-in users can utilize a toolbar to add styling to their text.
+Schema of the PostgreSQL database
 
-## 4. Projects Folder
+## [API Documentation]
 
-- Logged-in users can store their documents in a project folder.
-- Logged-in users can see their projects and the documents that are within them.
+API routes that return JSON and that will be used by the frontend routes for
+accessing the database from the backend
 
-## 5. Character Generator
+## [Frontend Routes]
 
-- Logged-in users can generate a new character
-> The character will have a name, age, location, and bio
-- Logged-in users can save characters they like for reference when they use the text editor.
+Routes that return an HTML page that the user can interact with
 
-# ** BONUS FEATURES/Stretch Goals **
+[MVP Feature List]: ./MVP-Features-List
 
-## 6. Ideas web
+[User Stories and Acceptance Criteria]: ./user-stories
 
-- Logged-in users can build an ideas web using drag and drop text boxes that contain their ideas.
+[Database Schema]: ./database-schema
 
-## 7. AI Author
+[Frontend Routes]: ./frontend-routes
 
-- Logged-in users can bypass writer's block with an AI that continues writing for you based on what you already have written.
-
-## 8. Collaborators
-
-- Logged-in users can add friends and invite them to collaborate on projects.
+[API Documentation]: ./api-documentation
